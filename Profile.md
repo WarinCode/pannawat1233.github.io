@@ -1,6 +1,5 @@
 ---
 title: pannawat
-permalink: /Profile/
 ---
 
 # [Pannawat Ningcharoen](https://pannawat1233.github.io/)

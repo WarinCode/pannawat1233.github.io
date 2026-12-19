@@ -1,6 +1,5 @@
 ---
 title: pannawat
-permalink: /Hash-function/
 ---
 
 # [Pannawat Ningcharoen](https://pannawat1233.github.io/)
